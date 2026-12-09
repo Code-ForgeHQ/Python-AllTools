@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+<title id="title">Python AllTools — The Complete Python Toolkit Platform</title>
+<desc id="desc">Dark blue and silver technology banner showing the Python AllTools brand and its developer tooling domains.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050a12"/><stop offset=".55" stop-color="#0a1627"/><stop offset="1" stop-color="#03070d"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67c5ff"/><stop offset=".48" stop-color="#1687e8"/><stop offset="1" stop-color="#0751a6"/></linearGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#8795a8"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#24405d" stroke-opacity=".28" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="480" fill="url(#bg)"/><rect width="1600" height="480" fill="url(#grid)"/>
+<path d="M0 85H1600M0 390H1600" stroke="#1d5b91" stroke-opacity=".45"/>
+<path d="M0 100L150 0M1450 480L1600 330M0 420L130 480M1470 0L1600 115" stroke="#258bd1" stroke-opacity=".45" stroke-width="2"/>
+<circle cx="1400" cy="180" r="210" fill="none" stroke="#1c5b91" stroke-opacity=".28"/><circle cx="1400" cy="180" r="170" fill="none" stroke="#328dcc" stroke-opacity=".2" stroke-dasharray="4 10"/>
+<g transform="translate(115 90)">
+  <circle cx="105" cy="105" r="98" fill="#071421" stroke="#1b6aa9" stroke-width="2"/>
+  <path d="M75 18h79c30 0 47 17 47 43v25h-86c-24 0-39 15-39 38v15H45c-22 0-37-15-37-38V65c0-29 23-47 67-47Z" fill="url(#blue)" stroke="#83ceff" stroke-width="2"/>
+  <path d="M140 192H61c-30 0-47-17-47-43v-25h86c24 0 39-15 39-38V71h31c22 0 37 15 37 38v36c0 29-23 47-67 47Z" fill="url(#silver)" stroke="#d7e0e9" stroke-width="2"/>
+  <circle cx="67" cy="57" r="9" fill="#06101c"/><circle cx="151" cy="151" r="9" fill="#06101c"/>
+  <path d="M14 105C-10 68 10 10 66 0M196 106c26 37 6 95-50 105" fill="none" stroke="#2499ed" stroke-width="3" filter="url(#glow)"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="390" y="192" fill="url(#silver)" font-size="82" font-weight="800" letter-spacing="2">PYTHON</text>
+  <text x="760" y="192" fill="url(#blue)" font-size="82" font-weight="800" letter-spacing="2">ALLTOOLS</text>
+  <path d="M392 220H1280" stroke="#3b91ce" stroke-width="2"/>
+  <text x="395" y="263" fill="#d4e0ed" font-size="27" letter-spacing="6">THE COMPLETE PYTHON TOOLKIT PLATFORM</text>
+  <text x="395" y="310" fill="#8ea5bd" font-size="17" letter-spacing="2">ONE CORE / ONE INTERFACE / AN EXTENSIBLE ECOSYSTEM</text>
+</g>
+<g transform="translate(95 365)" font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" font-size="15" fill="#d6e4f2">
+  <rect x="0" y="-22" width="1410" height="74" rx="12" fill="#081523" stroke="#1c4568"/>
+  <g fill="none" stroke="#48a9ef" stroke-width="2">
+    <path d="M32 0h28v22H32zM38 7h16M38 13h16M38 19h10"/><circle cx="172" cy="10" r="14"/><path d="M172 -11v42M151 10h42"/>
+    <path d="M278 22c-20-2-18-29 2-27 4-15 27-14 28 3 16 2 14 26-3 25"/><path d="M412 20l12-16 12 9 14-20"/>
+    <ellipse cx="552" cy="-1" rx="17" ry="7"/><path d="M535 -1v25c0 10 34 10 34 0V-1"/><circle cx="690" cy="10" r="17"/><path d="M673 10h34M690 -7v34"/>
+    <path d="M817 -7h28v31h-28zM823 0h16M823 7h16"/><path d="M951 10h34M968 -7v34M951 -7l34 34"/>
+    <path d="M1090 -8l18 7v15c0 12-18 20-18 20s-18-8-18-20V-1z"/><path d="M1223 -7h31v31h-31zM1230 1h17M1230 8h17M1230 15h11"/><path d="M1365 -8v34M1348 9h34"/>
+  </g>
+  <text x="46" y="44">DEVELOPMENT</text><text x="172" y="44">AUTOMATION</text><text x="292" y="44">AI / ML</text><text x="438" y="44">DATA</text><text x="552" y="44">DATABASES</text><text x="690" y="44">WEB / API</text><text x="831" y="44">NETWORKING</text><text x="968" y="44">SECURITY</text><text x="1090" y="44">SYSTEMS</text><text x="1239" y="44">MATH / VIZ</text><text x="1365" y="44">QUALITY</text>
+</g>
+</svg>
